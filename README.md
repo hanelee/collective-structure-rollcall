@@ -60,12 +60,3 @@ the paper (`table05_...`, `figure01_...`, `tableS3_...`); files in `output/in_te
 Every random step uses `numpy.random.default_rng(seed)` with the seeds in `config.py` (`SEEDS`): permutation tests of Tables 5, 6, 10 and the
 co-defection tests of Section 3.3.2, the cross-validation folds of the NOMINATE benchmarks in Table 1, the DC-SBM searches (seed = base + 100 K + run),
 and the jitter of Figures 3 and 4. Estimation by ADMM has no random component.
-
-## Reproducibility notes
-
-- **Stored fits.** `results/fits/fit_S101.npz` and `fit_S114.npz` are the fitted models used for all results. `01_estimation/fit_selected_model.py`
-  re-estimates them: the 101st is reproduced exactly; the 114th agrees to within solver tolerance (about 1e-4 in M and S). See `results/fits/README.md`.
-- **Voteview vintage.** Voteview revises its exports; `data/voteview_checksums.csv` holds the checksums of the files used. DW-NOMINATE scores of the 101st
-  Senate are stored in `data/external/nominate_S101.csv` as downloaded when the analysis was run.
-- **Factor signs** are not identified; the orientation used in each table is stated in `02_validation/README.md`.
-- Runtime of the default run is dominated by the co-defection tests (about 7 minutes), which loop over bills to keep the permutation draws identical.
