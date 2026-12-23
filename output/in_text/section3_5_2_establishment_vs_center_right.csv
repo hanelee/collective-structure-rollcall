@@ -1,0 +1,31 @@
+rollnumber,date,bill_number,vote_question,policy_area,yea_percent_B1_Establishment,yea_percent_B3_Center-right,yea_percent_B5_Insurgent,yea_percent_democrats,yea_percent_republicans,description
+59,2015-02-27,HR240,On the Cloture Motion,Emergency Management,70,44,6,100,43,"A bill making appropriations for the Department of Homeland Security for the fiscal year ending September 30, "
+60,2015-02-27,HR240,On the Motion to Table,Emergency Management,40,61,94,0,63,Of a perfecting nature.
+61,2015-02-27,HR240,On the Amendment,Emergency Management,65,39,6,100,39,Of a perfecting nature.
+62,2015-02-27,HR240,On Passage of the Bill,Emergency Management,70,44,6,100,43,"A bill making appropriations for the Department of Homeland Security for the fiscal year ending September 30, "
+65,2015-03-02,HR240,On the Motion to Table,Emergency Management,61,33,0,100,34,"A bill making appropriations for the Department of Homeland Security for the fiscal year ending September 30, "
+143,2015-04-14,HR2,On the Motion,Health,75,44,12,100,46,A bill to amend title XVIII of the Social Security Act to repeal the Medicare sustainable growth rate and stre
+164,2015-04-23,PN4,On the Cloture Motion,(none: nomination),80,22,0,100,37,"Loretta E. Lynch, of New York, to be Attorney General"
+206,2015-06-10,HR1735,On the Motion to Table,Armed Forces and National Security,40,53,87,2,58,To reauthorize and reform the Export-Import Bank of the United States.
+208,2015-06-15,PN88,On the Nomination,(none: nomination),65,36,10,100,41,"Matthew T. McGuire, of the District of Columbia, to be United States Executive Director of the International B"
+235,2015-07-14,S1177,On the Amendment,Education,26,72,100,0,63,To amend the Elementary and Secondary Education Act of 1965 relating to parental notification and opt-out of a
+256,2015-07-27,HR22,On the Amendment,Transportation and Public Works,63,44,20,98,44,To reauthorize and reform the Export-Import Bank of the United States.
+274,2015-10-05,PN14,On the Nomination,(none: nomination),78,47,25,100,53,"Dale A. Drozd, of California, to be United States District Judge for the Eastern District of California"
+292,2015-10-30,HR1314,On the Cloture Motion,Economics and Public Finance,65,29,0,100,34,A bill to amend the Internal Revenue Code of 1986 to provide for a right to an administrative appeal relating 
+293,2015-10-30,HR1314,On the Motion,Economics and Public Finance,65,29,0,100,34,A bill to amend the Internal Revenue Code of 1986 to provide for a right to an administrative appeal relating 
+294,2015-10-30,HR1314,On the Motion,Economics and Public Finance,65,29,0,100,34,A bill to amend the Internal Revenue Code of 1986 to provide for a right to an administrative appeal relating 
+337,2015-12-18,HR2029,On the Motion to Table,Economics and Public Finance,20,56,100,4,55,"A bill making appropriations for military construction, the Department of Veterans Affairs, and related agenci"
+347,2016-01-28,S2012,On the Amendment,Energy,65,38,8,100,41,To require the Comptroller General of the United States to conduct a review and submit a report on energy prod
+388,2016-04-19,S2012,On the Amendment,Energy,75,29,7,100,40,To improve the accuracy of mortgage underwriting used by the Federal Housing Administration by ensuring that e
+389,2016-04-19,S2012,On the Amendment,Energy,45,76,80,0,65,To add provisions relating to acquisition of Federal land under the Land and Water Conservation Fund.
+392,2016-04-19,S2012,On the Motion,Energy,50,65,80,0,63,To provide for the establishment of free market enterprise zones in order to help facilitate the creation of n
+395,2016-04-20,HR2028,On the Amendment,Economics and Public Finance,20,61,67,0,47,"To eliminate funding for the Appalachian Regional Commission, the Delta Regional Authority, the Denali Commiss"
+414,2016-05-17,HR2577,On the Cloture Motion,Economics and Public Finance,75,39,7,100,44,Zika response and preparedness.
+415,2016-05-19,HR2577,On the Motion,Economics and Public Finance,75,50,7,100,47,Zika response and preparedness.
+416,2016-05-19,HR2577,On the Amendment,Economics and Public Finance,75,39,7,100,43,Zika response and preparedness.
+420,2016-05-19,HR2577,On the Motion to Table,Economics and Public Finance,55,28,0,100,30,To prohibit the use of funds to carry out a rule and notice of the Department of Housing and Urban Development
+424,2016-05-24,SJRES28,On the Motion to Proceed,Agriculture and Food,55,39,60,68,51,"A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of "
+425,2016-05-25,SJRES28,On the Joint Resolution,Agriculture and Food,55,39,60,62,51,"A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of "
+427,2016-05-26,PN771,On the Nomination,(none: nomination),70,47,12,100,45,"Laura S. H. Holgate, of Virginia, to be the Representative of the United States of America to the Internationa"
+429,2016-06-07,S2943,On the Amendment,Armed Forces and National Security,60,44,12,100,41,"To provide that certain provisions in this Act relating to limitations, transparency, and oversight regarding "
+440,2016-06-16,S524,On the Motion,Crime and Law Enforcement,70,39,20,100,45,To authorize the Attorney General and Secretary of Health and Human Services to award grants to address the na

@@ -1,0 +1,37 @@
+rollnumber,date,bill_number,vote_question,policy_area,yea_percent_B2_Moderate,yea_percent_B4_Liberal,yea_percent_democrats,yea_percent_republicans,description,topic
+1,2015-01-08,HR26,On the Amendment,Finance and Financial Sector,46,100,70,0,In the nature of a substitute.,other
+83,2015-03-24,SCONRES11,On the Amendment,Economics and Public Finance,75,18,48,100,To establish a deficit-neutral reserve fund relating to legislation submitted to Congress by President Obama t,other
+180,2015-05-14,HR1314,On Cloture on the Motion to Proceed,Economics and Public Finance,54,0,28,100,A bill to amend the Internal Revenue Code of 1986 to provide for a right to an administrative appeal relating ,trade
+183,2015-05-21,HR1314,On the Cloture Motion,Economics and Public Finance,54,0,28,91,In the nature of a substitute.,trade
+186,2015-05-22,HR1314,On the Amendment,Economics and Public Finance,75,23,50,89,Of a perfecting nature.,trade
+191,2015-05-22,HR1314,On the Amendment,Economics and Public Finance,54,5,30,91,In the nature of a substitute.,trade
+192,2015-05-22,HR1314,On the Cloture Motion,Economics and Public Finance,54,0,28,91,A bill to amend the Internal Revenue Code of 1986 to provide for a right to an administrative appeal relating ,trade
+193,2015-05-22,HR1314,On Passage of the Bill,Economics and Public Finance,54,5,30,91,A bill to amend the Internal Revenue Code of 1986 to provide for a right to an administrative appeal relating ,trade
+215,2015-06-18,HR1735,On Passage of the Bill,Armed Forces and National Security,87,9,49,96,"An act to authorize appropriations for fiscal year 2016 for military activities of the Department of Defense, ",defense authorization
+218,2015-06-23,HR2146,On the Cloture Motion,Foreign Trade and International Finance,54,0,29,90,"A bill to amend the Internal Revenue Code of 1986 to allow Federal law enforcement officers, firefighters, and",trade
+219,2015-06-24,HR2146,On the Motion,Foreign Trade and International Finance,54,0,28,90,"A bill to amend the Internal Revenue Code of 1986 to allow Federal law enforcement officers, firefighters, and",trade
+229,2015-07-09,HR1735,On the Cloture Motion,Armed Forces and National Security,91,50,71,96,"An act to authorize appropriations for fiscal year 2016 for military activities of the Department of Defense, ",defense authorization
+245,2015-07-16,S1177,On the Amendment,Education,57,14,36,81,To amend the allocation of funds under subpart 2 of part A of title I of the Elementary and Secondary Educatio,other
+252,2015-07-24,HR22,On the Motion to Proceed,Transportation and Public Works,53,44,49,81,A bill to amend the Internal Revenue Code of 1986 to exempt employees with health coverage under TRICARE or th,other
+257,2015-07-27,HR22,On the Cloture Motion,Transportation and Public Works,64,38,51,78,In the nature of a substitute.,other
+258,2015-07-29,HR22,On the Amendment,Transportation and Public Works,67,36,52,70,In the nature of a substitute.,other
+259,2015-07-29,HR22,On the Cloture Motion,Transportation and Public Works,67,36,52,76,A bill to amend the Internal Revenue Code of 1986 to exempt employees with health coverage under TRICARE or th,other
+260,2015-07-30,HR22,On Passage of the Bill,Transportation and Public Works,67,50,59,72,"An act to authorize funds for Federal-aid highways, highway safety programs, and transit programs, and for oth",other
+275,2015-10-06,HR1735,On the Cloture Motion,Armed Forces and National Security,79,9,46,98,"An act to authorize appropriations for fiscal year 2016 for military activities of the Department of Defense, ",defense authorization
+276,2015-10-07,HR1735,On the Motion,Armed Forces and National Security,79,9,46,98,"An act to authorize appropriations for fiscal year 2016 for military activities of the Department of Defense, ",defense authorization
+277,2015-10-07,HR1735,On the Conference Report,Armed Forces and National Security,79,9,46,96,"An act to authorize appropriations for fiscal year 2016 for military activities of the Department of Defense, ",defense authorization
+282,2015-10-22,S754,On the Amendment,Government Operations and Politics,29,68,48,20,To prohibit liability immunity to applying to private entities that break user or privacy agreements with cust,other
+291,2015-10-27,S754,On Passage of the Bill,Government Operations and Politics,83,50,67,88,An original bill to improve cybersecurity in the United States through enhanced sharing of information about c,other
+360,2016-02-11,HR644,On the Cloture Motion,Armed Forces and National Security,88,24,58,94,"An act to reauthorize trade facilitation and trade enforcement functions and activities, and for other purpose",trade
+361,2016-02-11,HR644,On the Conference Report,Armed Forces and National Security,92,29,62,94,"An act to reauthorize trade facilitation and trade enforcement functions and activities, and for other purpose",trade
+425,2016-05-25,SJRES28,On the Joint Resolution,Agriculture and Food,79,43,62,51,"A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of ",other
+435,2016-06-09,S2943,On the Cloture Motion,Armed Forces and National Security,52,5,30,80,To address unfunded priorities of the Armed Forces.,defense authorization
+436,2016-06-10,S2943,On the Cloture Motion,Armed Forces and National Security,71,18,47,94,An original bill to authorize appropriations for fiscal year 2017 for military activities of the Department of,defense authorization
+456,2016-06-29,S764,On the Motion,Agriculture and Food,64,14,40,94,"A bill to reauthorize and amend the National Sea Grant College Program Act, and for other purposes.",other
+460,2016-07-06,S764,On the Cloture Motion,Agriculture and Food,62,14,40,90,"A bill to reauthorize and amend the National Sea Grant College Program Act, and for other purposes.",other
+461,2016-07-07,S764,On the Motion to Table,Agriculture and Food,43,86,64,6,To change the enactment date.,other
+462,2016-07-07,S764,On the Motion,Agriculture and Food,65,29,48,86,"A bill to reauthorize and amend the National Sea Grant College Program Act, and for other purposes.",other
+484,2016-09-21,SJRES39,On the Motion to Table,International Affairs,61,36,49,92,A joint resolution relating to the disapproval of the proposed foreign military sale to the Government of the ,other
+500,2016-12-09,HR2028,On the Motion,Economics and Public Finance,67,32,50,75,A bill making appropriations for energy and water development and related agencies for the fiscal year ending ,other
+501,2016-12-10,S612,On the Cloture Motion,Government Operations and Politics,71,32,52,85,A bill to designate the Federal building and United States courthouse located at 1300 Victoria Street in Lared,other
+502,2016-12-10,S612,On the Motion,Government Operations and Politics,88,50,70,87,A bill to designate the Federal building and United States courthouse located at 1300 Victoria Street in Lared,other

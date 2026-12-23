@@ -1,0 +1,11 @@
+block_a,block_b,n_opposite_majority,n_roll_calls,percent,quoted_in_paper
+B1 Establishment Republicans,B2 Moderate Democrats,262,502,52.2,
+B1 Establishment Republicans,B3 Center-right Republicans,30,502,6.0,6.0
+B1 Establishment Republicans,B4 Liberal Democrats,298,502,59.4,
+B1 Establishment Republicans,B5 Insurgent Republicans,76,502,15.1,15.1
+B2 Moderate Democrats,B3 Center-right Republicans,292,502,58.2,
+B2 Moderate Democrats,B4 Liberal Democrats,36,502,7.2,7.2
+B2 Moderate Democrats,B5 Insurgent Republicans,318,502,63.3,
+B3 Center-right Republicans,B4 Liberal Democrats,326,502,64.9,
+B3 Center-right Republicans,B5 Insurgent Republicans,50,502,10.0,10.0
+B4 Liberal Democrats,B5 Insurgent Republicans,344,502,68.5,

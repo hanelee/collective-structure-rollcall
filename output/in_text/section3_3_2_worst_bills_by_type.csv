@@ -1,0 +1,9 @@
+senate,vote_type,among_20_worst
+101,party-line,0
+101,consensus,0
+101,intra-party split,20
+101,mixed,0
+114,party-line,0
+114,consensus,5
+114,intra-party split,14
+114,mixed,1

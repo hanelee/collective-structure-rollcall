@@ -1,0 +1,892 @@
+congress,K,icpsr,name,party,state,block
+101,2,660,"BENTSEN, Lloyd Millard, Jr.",D,TX,0
+101,2,1252,"BURDICK, Quentin Northrup",D,ND,0
+101,2,1366,"BYRD, Robert Carlyle",D,WV,0
+101,2,4812,"INOUYE, Daniel Ken",D,HI,0
+101,2,9369,"THURMOND, James Strom",R,SC,1
+101,2,10513,"DOLE, Robert Joseph (Bob)",R,KS,1
+101,2,10700,"ADAMS, Brockman (Brock)",D,WA,0
+101,2,10791,"PRYOR, David Hampton",D,AR,0
+101,2,10808,"KENNEDY, Edward Moore (Ted)",D,MA,0
+101,2,10818,"PELL, Claiborne de Borda",D,RI,0
+101,2,11029,"McCLURE, James Albertus",R,ID,1
+101,2,11043,"RIEGLE, Donald Wayne, Jr.",D,MI,0
+101,2,11044,"ROTH, William Victor, Jr.",R,DE,1
+101,2,11203,"HATFIELD, Mark Odom",R,OR,1
+101,2,11204,"HOLLINGS, Ernest Frederick (Fritz)",D,SC,0
+101,2,12103,"CRANSTON, Alan",D,CA,0
+101,2,12107,"PACKWOOD, Robert William",R,OR,1
+101,2,12109,"STEVENS, Theodore Fulton (Ted)",R,AK,1
+101,2,13039,"SARBANES, Paul Spyros",D,MD,0
+101,2,13050,"HEINZ, Henry John, III",R,PA,1
+101,2,13056,"BREAUX, John Berlinger",D,LA,0
+101,2,14002,"ARMSTRONG, William Lester",R,CO,1
+101,2,14009,"COCHRAN, William Thad",R,MS,1
+101,2,14010,"COHEN, William Sebastian",R,ME,1
+101,2,14031,"LOTT, Chester Trent",R,MS,1
+101,2,14056,"SYMMS, Steven Douglas",R,ID,1
+101,2,14073,"METZENBAUM, Howard Morton",D,OH,0
+101,2,14101,"BIDEN, Joseph Robinette (Joe), Jr.",D,DE,0
+101,2,14103,"DOMENICI, Pete Vichi",R,NM,1
+101,2,14105,"HELMS, Jesse",R,NC,1
+101,2,14107,"JOHNSTON, John Bennett, Jr.",D,LA,0
+101,2,14108,"NUNN, Samuel Augustus",D,GA,0
+101,2,14203,"BAUCUS, Max Sieben",D,MT,0
+101,2,14213,"DODD, Christopher John",D,CT,0
+101,2,14226,"GRASSLEY, Charles Ernest",R,IA,1
+101,2,14230,"HARKIN, Thomas Richard (Tom)",D,IA,0
+101,2,14240,"JEFFORDS, James Merrill",R,VT,1
+101,2,14242,"KASTEN, Robert Walter, Jr.",R,WI,1
+101,2,14268,"PRESSLER, Larry Lee",R,SD,1
+101,2,14275,"SIMON, Paul Martin",D,IL,0
+101,2,14282,"WIRTH, Timothy E.",D,CO,0
+101,2,14300,"BUMPERS, Dale",D,AR,0
+101,2,14302,"FORD, Wendell Hampton",D,KY,0
+101,2,14303,"GARN, Edwin Jacob (Jake)",R,UT,1
+101,2,14304,"GLENN, John Herschel, Jr.",D,OH,0
+101,2,14307,"LEAHY, Patrick Joseph",D,VT,0
+101,2,14423,"GORE, Albert Arnold, Jr.",D,TN,0
+101,2,14440,"MIKULSKI, Barbara Ann",D,MD,0
+101,2,14467,"FOWLER, Wyche, Jr.",D,GA,0
+101,2,14500,"CHAFEE, John Hubbard",R,RI,1
+101,2,14501,"DANFORTH, John Claggett",R,MO,1
+101,2,14502,"DeCONCINI, Dennis Webster",D,AZ,0
+101,2,14503,"HATCH, Orrin Grant",R,UT,1
+101,2,14506,"LUGAR, Richard Green",R,IN,1
+101,2,14508,"MOYNIHAN, Daniel Patrick",D,NY,0
+101,2,14509,"SASSER, James Ralph",D,TN,0
+101,2,14511,"WALLOP, Malcolm",R,WY,1
+101,2,14617,"DASCHLE, Thomas Andrew",D,SD,0
+101,2,14628,"GRAMM, William Philip (Phil)",R,TX,1
+101,2,14659,"SHELBY, Richard C.",D,AL,0
+101,2,14700,"BOREN, David Lyle",D,OK,0
+101,2,14701,"BOSCHWITZ, Rudolph Eli (Rudy)",R,MN,1
+101,2,14702,"BRADLEY, William Warren (Bill)",D,NJ,0
+101,2,14703,"DURENBERGER, David Ferdinand",R,MN,1
+101,2,14704,"EXON, J. James",D,NE,0
+101,2,14705,"HEFLIN, Howell Thomas",D,AL,0
+101,2,14706,"HUMPHREY, Gordon John",R,NH,1
+101,2,14708,"KASSEBAUM, Nancy Landon",R,KS,1
+101,2,14709,"LEVIN, Carl",D,MI,0
+101,2,14710,"SIMPSON, Alan Kooi",R,WY,1
+101,2,14712,"WARNER, John William",R,VA,1
+101,2,14713,"MITCHELL, George John",D,ME,0
+101,2,14806,"COATS, Daniel Ray",R,IN,1
+101,2,14900,"D'AMATO, Alfonse Marcello",R,NY,1
+101,2,14902,"DIXON, Alan John",D,IL,0
+101,2,14904,"GORTON, Thomas Slade, III (Slade)",R,WA,1
+101,2,14907,"MURKOWSKI, Frank Hughes",R,AK,1
+101,2,14908,"NICKLES, Donald Lee",R,OK,1
+101,2,14909,"RUDMAN, Warren Bruce",R,NH,1
+101,2,14910,"SPECTER, Arlen",R,PA,1
+101,2,14912,"BINGAMAN, Jesse Francis (Jeff), Jr.",D,NM,0
+101,2,14914,"LAUTENBERG, Frank Raleigh",D,NJ,0
+101,2,14915,"WILSON, Pete",R,CA,1
+101,2,14920,"KERRY, John Forbes",D,MA,0
+101,2,14921,"MCCONNELL, Addison Mitchell (Mitch)",R,KY,1
+101,2,14922,"ROCKEFELLER, John Davison (Jay), IV",D,WV,0
+101,2,15037,"MACK, Connie, III",R,FL,1
+101,2,15039,"McCAIN, John Sidney, III",R,AZ,1
+101,2,15054,"REID, Harry",D,NV,0
+101,2,15501,"BOND, Christopher Samuel (Kit)",R,MO,1
+101,2,15502,"CONRAD, Kent",D,ND,0
+101,2,15503,"GRAHAM, Daniel Robert (Bob)",D,FL,0
+101,2,15504,"SANFORD, (James) Terry",D,NC,0
+101,2,15700,"BRYAN, Richard H",D,NV,0
+101,2,15701,"BURNS, Conrad",R,MT,1
+101,2,15702,"KERREY, J. Robert",D,NE,0
+101,2,15703,"KOHL, Herbert H.",D,WI,0
+101,2,15704,"LIEBERMAN, Joseph I.",D,CT,0
+101,2,15705,"ROBB, Charles Spittal",D,VA,0
+101,3,660,"BENTSEN, Lloyd Millard, Jr.",D,TX,0
+101,3,1252,"BURDICK, Quentin Northrup",D,ND,0
+101,3,1366,"BYRD, Robert Carlyle",D,WV,0
+101,3,4812,"INOUYE, Daniel Ken",D,HI,1
+101,3,9369,"THURMOND, James Strom",R,SC,2
+101,3,10513,"DOLE, Robert Joseph (Bob)",R,KS,2
+101,3,10700,"ADAMS, Brockman (Brock)",D,WA,1
+101,3,10791,"PRYOR, David Hampton",D,AR,0
+101,3,10808,"KENNEDY, Edward Moore (Ted)",D,MA,1
+101,3,10818,"PELL, Claiborne de Borda",D,RI,1
+101,3,11029,"McCLURE, James Albertus",R,ID,2
+101,3,11043,"RIEGLE, Donald Wayne, Jr.",D,MI,1
+101,3,11044,"ROTH, William Victor, Jr.",R,DE,2
+101,3,11203,"HATFIELD, Mark Odom",R,OR,2
+101,3,11204,"HOLLINGS, Ernest Frederick (Fritz)",D,SC,0
+101,3,12103,"CRANSTON, Alan",D,CA,1
+101,3,12107,"PACKWOOD, Robert William",R,OR,2
+101,3,12109,"STEVENS, Theodore Fulton (Ted)",R,AK,2
+101,3,13039,"SARBANES, Paul Spyros",D,MD,1
+101,3,13050,"HEINZ, Henry John, III",R,PA,2
+101,3,13056,"BREAUX, John Berlinger",D,LA,0
+101,3,14002,"ARMSTRONG, William Lester",R,CO,2
+101,3,14009,"COCHRAN, William Thad",R,MS,2
+101,3,14010,"COHEN, William Sebastian",R,ME,2
+101,3,14031,"LOTT, Chester Trent",R,MS,2
+101,3,14056,"SYMMS, Steven Douglas",R,ID,2
+101,3,14073,"METZENBAUM, Howard Morton",D,OH,1
+101,3,14101,"BIDEN, Joseph Robinette (Joe), Jr.",D,DE,1
+101,3,14103,"DOMENICI, Pete Vichi",R,NM,2
+101,3,14105,"HELMS, Jesse",R,NC,2
+101,3,14107,"JOHNSTON, John Bennett, Jr.",D,LA,0
+101,3,14108,"NUNN, Samuel Augustus",D,GA,0
+101,3,14203,"BAUCUS, Max Sieben",D,MT,0
+101,3,14213,"DODD, Christopher John",D,CT,1
+101,3,14226,"GRASSLEY, Charles Ernest",R,IA,2
+101,3,14230,"HARKIN, Thomas Richard (Tom)",D,IA,1
+101,3,14240,"JEFFORDS, James Merrill",R,VT,2
+101,3,14242,"KASTEN, Robert Walter, Jr.",R,WI,2
+101,3,14268,"PRESSLER, Larry Lee",R,SD,2
+101,3,14275,"SIMON, Paul Martin",D,IL,1
+101,3,14282,"WIRTH, Timothy E.",D,CO,1
+101,3,14300,"BUMPERS, Dale",D,AR,0
+101,3,14302,"FORD, Wendell Hampton",D,KY,0
+101,3,14303,"GARN, Edwin Jacob (Jake)",R,UT,2
+101,3,14304,"GLENN, John Herschel, Jr.",D,OH,0
+101,3,14307,"LEAHY, Patrick Joseph",D,VT,1
+101,3,14423,"GORE, Albert Arnold, Jr.",D,TN,0
+101,3,14440,"MIKULSKI, Barbara Ann",D,MD,1
+101,3,14467,"FOWLER, Wyche, Jr.",D,GA,0
+101,3,14500,"CHAFEE, John Hubbard",R,RI,2
+101,3,14501,"DANFORTH, John Claggett",R,MO,2
+101,3,14502,"DeCONCINI, Dennis Webster",D,AZ,0
+101,3,14503,"HATCH, Orrin Grant",R,UT,2
+101,3,14506,"LUGAR, Richard Green",R,IN,2
+101,3,14508,"MOYNIHAN, Daniel Patrick",D,NY,1
+101,3,14509,"SASSER, James Ralph",D,TN,1
+101,3,14511,"WALLOP, Malcolm",R,WY,2
+101,3,14617,"DASCHLE, Thomas Andrew",D,SD,0
+101,3,14628,"GRAMM, William Philip (Phil)",R,TX,2
+101,3,14659,"SHELBY, Richard C.",D,AL,0
+101,3,14700,"BOREN, David Lyle",D,OK,0
+101,3,14701,"BOSCHWITZ, Rudolph Eli (Rudy)",R,MN,2
+101,3,14702,"BRADLEY, William Warren (Bill)",D,NJ,1
+101,3,14703,"DURENBERGER, David Ferdinand",R,MN,2
+101,3,14704,"EXON, J. James",D,NE,0
+101,3,14705,"HEFLIN, Howell Thomas",D,AL,0
+101,3,14706,"HUMPHREY, Gordon John",R,NH,2
+101,3,14708,"KASSEBAUM, Nancy Landon",R,KS,2
+101,3,14709,"LEVIN, Carl",D,MI,1
+101,3,14710,"SIMPSON, Alan Kooi",R,WY,2
+101,3,14712,"WARNER, John William",R,VA,2
+101,3,14713,"MITCHELL, George John",D,ME,1
+101,3,14806,"COATS, Daniel Ray",R,IN,2
+101,3,14900,"D'AMATO, Alfonse Marcello",R,NY,2
+101,3,14902,"DIXON, Alan John",D,IL,0
+101,3,14904,"GORTON, Thomas Slade, III (Slade)",R,WA,2
+101,3,14907,"MURKOWSKI, Frank Hughes",R,AK,2
+101,3,14908,"NICKLES, Donald Lee",R,OK,2
+101,3,14909,"RUDMAN, Warren Bruce",R,NH,2
+101,3,14910,"SPECTER, Arlen",R,PA,2
+101,3,14912,"BINGAMAN, Jesse Francis (Jeff), Jr.",D,NM,0
+101,3,14914,"LAUTENBERG, Frank Raleigh",D,NJ,1
+101,3,14915,"WILSON, Pete",R,CA,2
+101,3,14920,"KERRY, John Forbes",D,MA,1
+101,3,14921,"MCCONNELL, Addison Mitchell (Mitch)",R,KY,2
+101,3,14922,"ROCKEFELLER, John Davison (Jay), IV",D,WV,0
+101,3,15037,"MACK, Connie, III",R,FL,2
+101,3,15039,"McCAIN, John Sidney, III",R,AZ,2
+101,3,15054,"REID, Harry",D,NV,0
+101,3,15501,"BOND, Christopher Samuel (Kit)",R,MO,2
+101,3,15502,"CONRAD, Kent",D,ND,0
+101,3,15503,"GRAHAM, Daniel Robert (Bob)",D,FL,0
+101,3,15504,"SANFORD, (James) Terry",D,NC,0
+101,3,15700,"BRYAN, Richard H",D,NV,0
+101,3,15701,"BURNS, Conrad",R,MT,2
+101,3,15702,"KERREY, J. Robert",D,NE,0
+101,3,15703,"KOHL, Herbert H.",D,WI,1
+101,3,15704,"LIEBERMAN, Joseph I.",D,CT,1
+101,3,15705,"ROBB, Charles Spittal",D,VA,0
+101,4,660,"BENTSEN, Lloyd Millard, Jr.",D,TX,0
+101,4,1252,"BURDICK, Quentin Northrup",D,ND,0
+101,4,1366,"BYRD, Robert Carlyle",D,WV,0
+101,4,4812,"INOUYE, Daniel Ken",D,HI,1
+101,4,9369,"THURMOND, James Strom",R,SC,2
+101,4,10513,"DOLE, Robert Joseph (Bob)",R,KS,2
+101,4,10700,"ADAMS, Brockman (Brock)",D,WA,1
+101,4,10791,"PRYOR, David Hampton",D,AR,0
+101,4,10808,"KENNEDY, Edward Moore (Ted)",D,MA,1
+101,4,10818,"PELL, Claiborne de Borda",D,RI,1
+101,4,11029,"McCLURE, James Albertus",R,ID,2
+101,4,11043,"RIEGLE, Donald Wayne, Jr.",D,MI,1
+101,4,11044,"ROTH, William Victor, Jr.",R,DE,3
+101,4,11203,"HATFIELD, Mark Odom",R,OR,3
+101,4,11204,"HOLLINGS, Ernest Frederick (Fritz)",D,SC,0
+101,4,12103,"CRANSTON, Alan",D,CA,1
+101,4,12107,"PACKWOOD, Robert William",R,OR,3
+101,4,12109,"STEVENS, Theodore Fulton (Ted)",R,AK,3
+101,4,13039,"SARBANES, Paul Spyros",D,MD,1
+101,4,13050,"HEINZ, Henry John, III",R,PA,3
+101,4,13056,"BREAUX, John Berlinger",D,LA,0
+101,4,14002,"ARMSTRONG, William Lester",R,CO,3
+101,4,14009,"COCHRAN, William Thad",R,MS,2
+101,4,14010,"COHEN, William Sebastian",R,ME,3
+101,4,14031,"LOTT, Chester Trent",R,MS,2
+101,4,14056,"SYMMS, Steven Douglas",R,ID,2
+101,4,14073,"METZENBAUM, Howard Morton",D,OH,1
+101,4,14101,"BIDEN, Joseph Robinette (Joe), Jr.",D,DE,1
+101,4,14103,"DOMENICI, Pete Vichi",R,NM,2
+101,4,14105,"HELMS, Jesse",R,NC,2
+101,4,14107,"JOHNSTON, John Bennett, Jr.",D,LA,0
+101,4,14108,"NUNN, Samuel Augustus",D,GA,0
+101,4,14203,"BAUCUS, Max Sieben",D,MT,0
+101,4,14213,"DODD, Christopher John",D,CT,1
+101,4,14226,"GRASSLEY, Charles Ernest",R,IA,3
+101,4,14230,"HARKIN, Thomas Richard (Tom)",D,IA,1
+101,4,14240,"JEFFORDS, James Merrill",R,VT,3
+101,4,14242,"KASTEN, Robert Walter, Jr.",R,WI,2
+101,4,14268,"PRESSLER, Larry Lee",R,SD,3
+101,4,14275,"SIMON, Paul Martin",D,IL,1
+101,4,14282,"WIRTH, Timothy E.",D,CO,1
+101,4,14300,"BUMPERS, Dale",D,AR,0
+101,4,14302,"FORD, Wendell Hampton",D,KY,0
+101,4,14303,"GARN, Edwin Jacob (Jake)",R,UT,2
+101,4,14304,"GLENN, John Herschel, Jr.",D,OH,0
+101,4,14307,"LEAHY, Patrick Joseph",D,VT,1
+101,4,14423,"GORE, Albert Arnold, Jr.",D,TN,0
+101,4,14440,"MIKULSKI, Barbara Ann",D,MD,1
+101,4,14467,"FOWLER, Wyche, Jr.",D,GA,0
+101,4,14500,"CHAFEE, John Hubbard",R,RI,3
+101,4,14501,"DANFORTH, John Claggett",R,MO,3
+101,4,14502,"DeCONCINI, Dennis Webster",D,AZ,0
+101,4,14503,"HATCH, Orrin Grant",R,UT,3
+101,4,14506,"LUGAR, Richard Green",R,IN,2
+101,4,14508,"MOYNIHAN, Daniel Patrick",D,NY,1
+101,4,14509,"SASSER, James Ralph",D,TN,1
+101,4,14511,"WALLOP, Malcolm",R,WY,2
+101,4,14617,"DASCHLE, Thomas Andrew",D,SD,0
+101,4,14628,"GRAMM, William Philip (Phil)",R,TX,2
+101,4,14659,"SHELBY, Richard C.",D,AL,0
+101,4,14700,"BOREN, David Lyle",D,OK,0
+101,4,14701,"BOSCHWITZ, Rudolph Eli (Rudy)",R,MN,2
+101,4,14702,"BRADLEY, William Warren (Bill)",D,NJ,1
+101,4,14703,"DURENBERGER, David Ferdinand",R,MN,3
+101,4,14704,"EXON, J. James",D,NE,0
+101,4,14705,"HEFLIN, Howell Thomas",D,AL,0
+101,4,14706,"HUMPHREY, Gordon John",R,NH,2
+101,4,14708,"KASSEBAUM, Nancy Landon",R,KS,2
+101,4,14709,"LEVIN, Carl",D,MI,1
+101,4,14710,"SIMPSON, Alan Kooi",R,WY,2
+101,4,14712,"WARNER, John William",R,VA,2
+101,4,14713,"MITCHELL, George John",D,ME,1
+101,4,14806,"COATS, Daniel Ray",R,IN,2
+101,4,14900,"D'AMATO, Alfonse Marcello",R,NY,3
+101,4,14902,"DIXON, Alan John",D,IL,0
+101,4,14904,"GORTON, Thomas Slade, III (Slade)",R,WA,2
+101,4,14907,"MURKOWSKI, Frank Hughes",R,AK,2
+101,4,14908,"NICKLES, Donald Lee",R,OK,2
+101,4,14909,"RUDMAN, Warren Bruce",R,NH,2
+101,4,14910,"SPECTER, Arlen",R,PA,3
+101,4,14912,"BINGAMAN, Jesse Francis (Jeff), Jr.",D,NM,0
+101,4,14914,"LAUTENBERG, Frank Raleigh",D,NJ,1
+101,4,14915,"WILSON, Pete",R,CA,3
+101,4,14920,"KERRY, John Forbes",D,MA,1
+101,4,14921,"MCCONNELL, Addison Mitchell (Mitch)",R,KY,2
+101,4,14922,"ROCKEFELLER, John Davison (Jay), IV",D,WV,0
+101,4,15037,"MACK, Connie, III",R,FL,2
+101,4,15039,"McCAIN, John Sidney, III",R,AZ,2
+101,4,15054,"REID, Harry",D,NV,0
+101,4,15501,"BOND, Christopher Samuel (Kit)",R,MO,2
+101,4,15502,"CONRAD, Kent",D,ND,0
+101,4,15503,"GRAHAM, Daniel Robert (Bob)",D,FL,0
+101,4,15504,"SANFORD, (James) Terry",D,NC,0
+101,4,15700,"BRYAN, Richard H",D,NV,0
+101,4,15701,"BURNS, Conrad",R,MT,2
+101,4,15702,"KERREY, J. Robert",D,NE,0
+101,4,15703,"KOHL, Herbert H.",D,WI,1
+101,4,15704,"LIEBERMAN, Joseph I.",D,CT,1
+101,4,15705,"ROBB, Charles Spittal",D,VA,0
+101,5,660,"BENTSEN, Lloyd Millard, Jr.",D,TX,0
+101,5,1252,"BURDICK, Quentin Northrup",D,ND,0
+101,5,1366,"BYRD, Robert Carlyle",D,WV,1
+101,5,4812,"INOUYE, Daniel Ken",D,HI,0
+101,5,9369,"THURMOND, James Strom",R,SC,2
+101,5,10513,"DOLE, Robert Joseph (Bob)",R,KS,2
+101,5,10700,"ADAMS, Brockman (Brock)",D,WA,3
+101,5,10791,"PRYOR, David Hampton",D,AR,1
+101,5,10808,"KENNEDY, Edward Moore (Ted)",D,MA,3
+101,5,10818,"PELL, Claiborne de Borda",D,RI,3
+101,5,11029,"McCLURE, James Albertus",R,ID,2
+101,5,11043,"RIEGLE, Donald Wayne, Jr.",D,MI,0
+101,5,11044,"ROTH, William Victor, Jr.",R,DE,2
+101,5,11203,"HATFIELD, Mark Odom",R,OR,4
+101,5,11204,"HOLLINGS, Ernest Frederick (Fritz)",D,SC,1
+101,5,12103,"CRANSTON, Alan",D,CA,3
+101,5,12107,"PACKWOOD, Robert William",R,OR,4
+101,5,12109,"STEVENS, Theodore Fulton (Ted)",R,AK,4
+101,5,13039,"SARBANES, Paul Spyros",D,MD,3
+101,5,13050,"HEINZ, Henry John, III",R,PA,4
+101,5,13056,"BREAUX, John Berlinger",D,LA,1
+101,5,14002,"ARMSTRONG, William Lester",R,CO,2
+101,5,14009,"COCHRAN, William Thad",R,MS,2
+101,5,14010,"COHEN, William Sebastian",R,ME,4
+101,5,14031,"LOTT, Chester Trent",R,MS,2
+101,5,14056,"SYMMS, Steven Douglas",R,ID,2
+101,5,14073,"METZENBAUM, Howard Morton",D,OH,3
+101,5,14101,"BIDEN, Joseph Robinette (Joe), Jr.",D,DE,0
+101,5,14103,"DOMENICI, Pete Vichi",R,NM,2
+101,5,14105,"HELMS, Jesse",R,NC,2
+101,5,14107,"JOHNSTON, John Bennett, Jr.",D,LA,1
+101,5,14108,"NUNN, Samuel Augustus",D,GA,1
+101,5,14203,"BAUCUS, Max Sieben",D,MT,1
+101,5,14213,"DODD, Christopher John",D,CT,3
+101,5,14226,"GRASSLEY, Charles Ernest",R,IA,2
+101,5,14230,"HARKIN, Thomas Richard (Tom)",D,IA,0
+101,5,14240,"JEFFORDS, James Merrill",R,VT,4
+101,5,14242,"KASTEN, Robert Walter, Jr.",R,WI,2
+101,5,14268,"PRESSLER, Larry Lee",R,SD,2
+101,5,14275,"SIMON, Paul Martin",D,IL,0
+101,5,14282,"WIRTH, Timothy E.",D,CO,3
+101,5,14300,"BUMPERS, Dale",D,AR,1
+101,5,14302,"FORD, Wendell Hampton",D,KY,1
+101,5,14303,"GARN, Edwin Jacob (Jake)",R,UT,2
+101,5,14304,"GLENN, John Herschel, Jr.",D,OH,0
+101,5,14307,"LEAHY, Patrick Joseph",D,VT,3
+101,5,14423,"GORE, Albert Arnold, Jr.",D,TN,0
+101,5,14440,"MIKULSKI, Barbara Ann",D,MD,3
+101,5,14467,"FOWLER, Wyche, Jr.",D,GA,0
+101,5,14500,"CHAFEE, John Hubbard",R,RI,4
+101,5,14501,"DANFORTH, John Claggett",R,MO,4
+101,5,14502,"DeCONCINI, Dennis Webster",D,AZ,0
+101,5,14503,"HATCH, Orrin Grant",R,UT,4
+101,5,14506,"LUGAR, Richard Green",R,IN,2
+101,5,14508,"MOYNIHAN, Daniel Patrick",D,NY,3
+101,5,14509,"SASSER, James Ralph",D,TN,0
+101,5,14511,"WALLOP, Malcolm",R,WY,2
+101,5,14617,"DASCHLE, Thomas Andrew",D,SD,1
+101,5,14628,"GRAMM, William Philip (Phil)",R,TX,2
+101,5,14659,"SHELBY, Richard C.",D,AL,1
+101,5,14700,"BOREN, David Lyle",D,OK,1
+101,5,14701,"BOSCHWITZ, Rudolph Eli (Rudy)",R,MN,2
+101,5,14702,"BRADLEY, William Warren (Bill)",D,NJ,0
+101,5,14703,"DURENBERGER, David Ferdinand",R,MN,4
+101,5,14704,"EXON, J. James",D,NE,1
+101,5,14705,"HEFLIN, Howell Thomas",D,AL,1
+101,5,14706,"HUMPHREY, Gordon John",R,NH,2
+101,5,14708,"KASSEBAUM, Nancy Landon",R,KS,2
+101,5,14709,"LEVIN, Carl",D,MI,0
+101,5,14710,"SIMPSON, Alan Kooi",R,WY,2
+101,5,14712,"WARNER, John William",R,VA,2
+101,5,14713,"MITCHELL, George John",D,ME,3
+101,5,14806,"COATS, Daniel Ray",R,IN,2
+101,5,14900,"D'AMATO, Alfonse Marcello",R,NY,4
+101,5,14902,"DIXON, Alan John",D,IL,1
+101,5,14904,"GORTON, Thomas Slade, III (Slade)",R,WA,2
+101,5,14907,"MURKOWSKI, Frank Hughes",R,AK,2
+101,5,14908,"NICKLES, Donald Lee",R,OK,2
+101,5,14909,"RUDMAN, Warren Bruce",R,NH,4
+101,5,14910,"SPECTER, Arlen",R,PA,4
+101,5,14912,"BINGAMAN, Jesse Francis (Jeff), Jr.",D,NM,0
+101,5,14914,"LAUTENBERG, Frank Raleigh",D,NJ,3
+101,5,14915,"WILSON, Pete",R,CA,4
+101,5,14920,"KERRY, John Forbes",D,MA,0
+101,5,14921,"MCCONNELL, Addison Mitchell (Mitch)",R,KY,2
+101,5,14922,"ROCKEFELLER, John Davison (Jay), IV",D,WV,1
+101,5,15037,"MACK, Connie, III",R,FL,2
+101,5,15039,"McCAIN, John Sidney, III",R,AZ,2
+101,5,15054,"REID, Harry",D,NV,1
+101,5,15501,"BOND, Christopher Samuel (Kit)",R,MO,2
+101,5,15502,"CONRAD, Kent",D,ND,1
+101,5,15503,"GRAHAM, Daniel Robert (Bob)",D,FL,0
+101,5,15504,"SANFORD, (James) Terry",D,NC,1
+101,5,15700,"BRYAN, Richard H",D,NV,1
+101,5,15701,"BURNS, Conrad",R,MT,2
+101,5,15702,"KERREY, J. Robert",D,NE,1
+101,5,15703,"KOHL, Herbert H.",D,WI,0
+101,5,15704,"LIEBERMAN, Joseph I.",D,CT,0
+101,5,15705,"ROBB, Charles Spittal",D,VA,1
+101,6,660,"BENTSEN, Lloyd Millard, Jr.",D,TX,0
+101,6,1252,"BURDICK, Quentin Northrup",D,ND,0
+101,6,1366,"BYRD, Robert Carlyle",D,WV,1
+101,6,4812,"INOUYE, Daniel Ken",D,HI,0
+101,6,9369,"THURMOND, James Strom",R,SC,2
+101,6,10513,"DOLE, Robert Joseph (Bob)",R,KS,3
+101,6,10700,"ADAMS, Brockman (Brock)",D,WA,4
+101,6,10791,"PRYOR, David Hampton",D,AR,0
+101,6,10808,"KENNEDY, Edward Moore (Ted)",D,MA,4
+101,6,10818,"PELL, Claiborne de Borda",D,RI,4
+101,6,11029,"McCLURE, James Albertus",R,ID,2
+101,6,11043,"RIEGLE, Donald Wayne, Jr.",D,MI,4
+101,6,11044,"ROTH, William Victor, Jr.",R,DE,3
+101,6,11203,"HATFIELD, Mark Odom",R,OR,5
+101,6,11204,"HOLLINGS, Ernest Frederick (Fritz)",D,SC,1
+101,6,12103,"CRANSTON, Alan",D,CA,4
+101,6,12107,"PACKWOOD, Robert William",R,OR,5
+101,6,12109,"STEVENS, Theodore Fulton (Ted)",R,AK,3
+101,6,13039,"SARBANES, Paul Spyros",D,MD,4
+101,6,13050,"HEINZ, Henry John, III",R,PA,5
+101,6,13056,"BREAUX, John Berlinger",D,LA,1
+101,6,14002,"ARMSTRONG, William Lester",R,CO,3
+101,6,14009,"COCHRAN, William Thad",R,MS,2
+101,6,14010,"COHEN, William Sebastian",R,ME,5
+101,6,14031,"LOTT, Chester Trent",R,MS,2
+101,6,14056,"SYMMS, Steven Douglas",R,ID,2
+101,6,14073,"METZENBAUM, Howard Morton",D,OH,4
+101,6,14101,"BIDEN, Joseph Robinette (Joe), Jr.",D,DE,4
+101,6,14103,"DOMENICI, Pete Vichi",R,NM,3
+101,6,14105,"HELMS, Jesse",R,NC,2
+101,6,14107,"JOHNSTON, John Bennett, Jr.",D,LA,1
+101,6,14108,"NUNN, Samuel Augustus",D,GA,1
+101,6,14203,"BAUCUS, Max Sieben",D,MT,1
+101,6,14213,"DODD, Christopher John",D,CT,4
+101,6,14226,"GRASSLEY, Charles Ernest",R,IA,3
+101,6,14230,"HARKIN, Thomas Richard (Tom)",D,IA,0
+101,6,14240,"JEFFORDS, James Merrill",R,VT,5
+101,6,14242,"KASTEN, Robert Walter, Jr.",R,WI,3
+101,6,14268,"PRESSLER, Larry Lee",R,SD,3
+101,6,14275,"SIMON, Paul Martin",D,IL,0
+101,6,14282,"WIRTH, Timothy E.",D,CO,4
+101,6,14300,"BUMPERS, Dale",D,AR,1
+101,6,14302,"FORD, Wendell Hampton",D,KY,1
+101,6,14303,"GARN, Edwin Jacob (Jake)",R,UT,2
+101,6,14304,"GLENN, John Herschel, Jr.",D,OH,0
+101,6,14307,"LEAHY, Patrick Joseph",D,VT,4
+101,6,14423,"GORE, Albert Arnold, Jr.",D,TN,0
+101,6,14440,"MIKULSKI, Barbara Ann",D,MD,4
+101,6,14467,"FOWLER, Wyche, Jr.",D,GA,0
+101,6,14500,"CHAFEE, John Hubbard",R,RI,5
+101,6,14501,"DANFORTH, John Claggett",R,MO,3
+101,6,14502,"DeCONCINI, Dennis Webster",D,AZ,0
+101,6,14503,"HATCH, Orrin Grant",R,UT,3
+101,6,14506,"LUGAR, Richard Green",R,IN,3
+101,6,14508,"MOYNIHAN, Daniel Patrick",D,NY,4
+101,6,14509,"SASSER, James Ralph",D,TN,4
+101,6,14511,"WALLOP, Malcolm",R,WY,2
+101,6,14617,"DASCHLE, Thomas Andrew",D,SD,0
+101,6,14628,"GRAMM, William Philip (Phil)",R,TX,2
+101,6,14659,"SHELBY, Richard C.",D,AL,1
+101,6,14700,"BOREN, David Lyle",D,OK,1
+101,6,14701,"BOSCHWITZ, Rudolph Eli (Rudy)",R,MN,3
+101,6,14702,"BRADLEY, William Warren (Bill)",D,NJ,5
+101,6,14703,"DURENBERGER, David Ferdinand",R,MN,5
+101,6,14704,"EXON, J. James",D,NE,1
+101,6,14705,"HEFLIN, Howell Thomas",D,AL,1
+101,6,14706,"HUMPHREY, Gordon John",R,NH,3
+101,6,14708,"KASSEBAUM, Nancy Landon",R,KS,3
+101,6,14709,"LEVIN, Carl",D,MI,0
+101,6,14710,"SIMPSON, Alan Kooi",R,WY,2
+101,6,14712,"WARNER, John William",R,VA,2
+101,6,14713,"MITCHELL, George John",D,ME,4
+101,6,14806,"COATS, Daniel Ray",R,IN,2
+101,6,14900,"D'AMATO, Alfonse Marcello",R,NY,5
+101,6,14902,"DIXON, Alan John",D,IL,1
+101,6,14904,"GORTON, Thomas Slade, III (Slade)",R,WA,3
+101,6,14907,"MURKOWSKI, Frank Hughes",R,AK,2
+101,6,14908,"NICKLES, Donald Lee",R,OK,2
+101,6,14909,"RUDMAN, Warren Bruce",R,NH,3
+101,6,14910,"SPECTER, Arlen",R,PA,5
+101,6,14912,"BINGAMAN, Jesse Francis (Jeff), Jr.",D,NM,0
+101,6,14914,"LAUTENBERG, Frank Raleigh",D,NJ,4
+101,6,14915,"WILSON, Pete",R,CA,3
+101,6,14920,"KERRY, John Forbes",D,MA,4
+101,6,14921,"MCCONNELL, Addison Mitchell (Mitch)",R,KY,2
+101,6,14922,"ROCKEFELLER, John Davison (Jay), IV",D,WV,0
+101,6,15037,"MACK, Connie, III",R,FL,3
+101,6,15039,"McCAIN, John Sidney, III",R,AZ,3
+101,6,15054,"REID, Harry",D,NV,0
+101,6,15501,"BOND, Christopher Samuel (Kit)",R,MO,2
+101,6,15502,"CONRAD, Kent",D,ND,1
+101,6,15503,"GRAHAM, Daniel Robert (Bob)",D,FL,0
+101,6,15504,"SANFORD, (James) Terry",D,NC,0
+101,6,15700,"BRYAN, Richard H",D,NV,1
+101,6,15701,"BURNS, Conrad",R,MT,2
+101,6,15702,"KERREY, J. Robert",D,NE,0
+101,6,15703,"KOHL, Herbert H.",D,WI,4
+101,6,15704,"LIEBERMAN, Joseph I.",D,CT,4
+101,6,15705,"ROBB, Charles Spittal",D,VA,1
+101,7,660,"BENTSEN, Lloyd Millard, Jr.",D,TX,0
+101,7,1252,"BURDICK, Quentin Northrup",D,ND,0
+101,7,1366,"BYRD, Robert Carlyle",D,WV,1
+101,7,4812,"INOUYE, Daniel Ken",D,HI,0
+101,7,9369,"THURMOND, James Strom",R,SC,2
+101,7,10513,"DOLE, Robert Joseph (Bob)",R,KS,2
+101,7,10700,"ADAMS, Brockman (Brock)",D,WA,3
+101,7,10791,"PRYOR, David Hampton",D,AR,0
+101,7,10808,"KENNEDY, Edward Moore (Ted)",D,MA,3
+101,7,10818,"PELL, Claiborne de Borda",D,RI,3
+101,7,11029,"McCLURE, James Albertus",R,ID,4
+101,7,11043,"RIEGLE, Donald Wayne, Jr.",D,MI,0
+101,7,11044,"ROTH, William Victor, Jr.",R,DE,5
+101,7,11203,"HATFIELD, Mark Odom",R,OR,6
+101,7,11204,"HOLLINGS, Ernest Frederick (Fritz)",D,SC,1
+101,7,12103,"CRANSTON, Alan",D,CA,3
+101,7,12107,"PACKWOOD, Robert William",R,OR,6
+101,7,12109,"STEVENS, Theodore Fulton (Ted)",R,AK,5
+101,7,13039,"SARBANES, Paul Spyros",D,MD,3
+101,7,13050,"HEINZ, Henry John, III",R,PA,6
+101,7,13056,"BREAUX, John Berlinger",D,LA,1
+101,7,14002,"ARMSTRONG, William Lester",R,CO,5
+101,7,14009,"COCHRAN, William Thad",R,MS,4
+101,7,14010,"COHEN, William Sebastian",R,ME,6
+101,7,14031,"LOTT, Chester Trent",R,MS,4
+101,7,14056,"SYMMS, Steven Douglas",R,ID,4
+101,7,14073,"METZENBAUM, Howard Morton",D,OH,3
+101,7,14101,"BIDEN, Joseph Robinette (Joe), Jr.",D,DE,3
+101,7,14103,"DOMENICI, Pete Vichi",R,NM,5
+101,7,14105,"HELMS, Jesse",R,NC,4
+101,7,14107,"JOHNSTON, John Bennett, Jr.",D,LA,1
+101,7,14108,"NUNN, Samuel Augustus",D,GA,1
+101,7,14203,"BAUCUS, Max Sieben",D,MT,1
+101,7,14213,"DODD, Christopher John",D,CT,3
+101,7,14226,"GRASSLEY, Charles Ernest",R,IA,5
+101,7,14230,"HARKIN, Thomas Richard (Tom)",D,IA,0
+101,7,14240,"JEFFORDS, James Merrill",R,VT,6
+101,7,14242,"KASTEN, Robert Walter, Jr.",R,WI,5
+101,7,14268,"PRESSLER, Larry Lee",R,SD,5
+101,7,14275,"SIMON, Paul Martin",D,IL,0
+101,7,14282,"WIRTH, Timothy E.",D,CO,3
+101,7,14300,"BUMPERS, Dale",D,AR,1
+101,7,14302,"FORD, Wendell Hampton",D,KY,1
+101,7,14303,"GARN, Edwin Jacob (Jake)",R,UT,2
+101,7,14304,"GLENN, John Herschel, Jr.",D,OH,0
+101,7,14307,"LEAHY, Patrick Joseph",D,VT,3
+101,7,14423,"GORE, Albert Arnold, Jr.",D,TN,0
+101,7,14440,"MIKULSKI, Barbara Ann",D,MD,3
+101,7,14467,"FOWLER, Wyche, Jr.",D,GA,0
+101,7,14500,"CHAFEE, John Hubbard",R,RI,6
+101,7,14501,"DANFORTH, John Claggett",R,MO,5
+101,7,14502,"DeCONCINI, Dennis Webster",D,AZ,0
+101,7,14503,"HATCH, Orrin Grant",R,UT,5
+101,7,14506,"LUGAR, Richard Green",R,IN,2
+101,7,14508,"MOYNIHAN, Daniel Patrick",D,NY,3
+101,7,14509,"SASSER, James Ralph",D,TN,3
+101,7,14511,"WALLOP, Malcolm",R,WY,4
+101,7,14617,"DASCHLE, Thomas Andrew",D,SD,0
+101,7,14628,"GRAMM, William Philip (Phil)",R,TX,2
+101,7,14659,"SHELBY, Richard C.",D,AL,1
+101,7,14700,"BOREN, David Lyle",D,OK,1
+101,7,14701,"BOSCHWITZ, Rudolph Eli (Rudy)",R,MN,5
+101,7,14702,"BRADLEY, William Warren (Bill)",D,NJ,6
+101,7,14703,"DURENBERGER, David Ferdinand",R,MN,6
+101,7,14704,"EXON, J. James",D,NE,1
+101,7,14705,"HEFLIN, Howell Thomas",D,AL,1
+101,7,14706,"HUMPHREY, Gordon John",R,NH,2
+101,7,14708,"KASSEBAUM, Nancy Landon",R,KS,2
+101,7,14709,"LEVIN, Carl",D,MI,0
+101,7,14710,"SIMPSON, Alan Kooi",R,WY,2
+101,7,14712,"WARNER, John William",R,VA,4
+101,7,14713,"MITCHELL, George John",D,ME,3
+101,7,14806,"COATS, Daniel Ray",R,IN,2
+101,7,14900,"D'AMATO, Alfonse Marcello",R,NY,6
+101,7,14902,"DIXON, Alan John",D,IL,1
+101,7,14904,"GORTON, Thomas Slade, III (Slade)",R,WA,2
+101,7,14907,"MURKOWSKI, Frank Hughes",R,AK,2
+101,7,14908,"NICKLES, Donald Lee",R,OK,4
+101,7,14909,"RUDMAN, Warren Bruce",R,NH,5
+101,7,14910,"SPECTER, Arlen",R,PA,6
+101,7,14912,"BINGAMAN, Jesse Francis (Jeff), Jr.",D,NM,0
+101,7,14914,"LAUTENBERG, Frank Raleigh",D,NJ,3
+101,7,14915,"WILSON, Pete",R,CA,5
+101,7,14920,"KERRY, John Forbes",D,MA,3
+101,7,14921,"MCCONNELL, Addison Mitchell (Mitch)",R,KY,4
+101,7,14922,"ROCKEFELLER, John Davison (Jay), IV",D,WV,1
+101,7,15037,"MACK, Connie, III",R,FL,5
+101,7,15039,"McCAIN, John Sidney, III",R,AZ,2
+101,7,15054,"REID, Harry",D,NV,0
+101,7,15501,"BOND, Christopher Samuel (Kit)",R,MO,2
+101,7,15502,"CONRAD, Kent",D,ND,1
+101,7,15503,"GRAHAM, Daniel Robert (Bob)",D,FL,0
+101,7,15504,"SANFORD, (James) Terry",D,NC,0
+101,7,15700,"BRYAN, Richard H",D,NV,1
+101,7,15701,"BURNS, Conrad",R,MT,4
+101,7,15702,"KERREY, J. Robert",D,NE,0
+101,7,15703,"KOHL, Herbert H.",D,WI,3
+101,7,15704,"LIEBERMAN, Joseph I.",D,CT,3
+101,7,15705,"ROBB, Charles Spittal",D,VA,1
+101,8,660,"BENTSEN, Lloyd Millard, Jr.",D,TX,0
+101,8,1252,"BURDICK, Quentin Northrup",D,ND,1
+101,8,1366,"BYRD, Robert Carlyle",D,WV,2
+101,8,4812,"INOUYE, Daniel Ken",D,HI,0
+101,8,9369,"THURMOND, James Strom",R,SC,3
+101,8,10513,"DOLE, Robert Joseph (Bob)",R,KS,4
+101,8,10700,"ADAMS, Brockman (Brock)",D,WA,5
+101,8,10791,"PRYOR, David Hampton",D,AR,1
+101,8,10808,"KENNEDY, Edward Moore (Ted)",D,MA,5
+101,8,10818,"PELL, Claiborne de Borda",D,RI,5
+101,8,11029,"McCLURE, James Albertus",R,ID,3
+101,8,11043,"RIEGLE, Donald Wayne, Jr.",D,MI,1
+101,8,11044,"ROTH, William Victor, Jr.",R,DE,4
+101,8,11203,"HATFIELD, Mark Odom",R,OR,6
+101,8,11204,"HOLLINGS, Ernest Frederick (Fritz)",D,SC,2
+101,8,12103,"CRANSTON, Alan",D,CA,5
+101,8,12107,"PACKWOOD, Robert William",R,OR,6
+101,8,12109,"STEVENS, Theodore Fulton (Ted)",R,AK,4
+101,8,13039,"SARBANES, Paul Spyros",D,MD,5
+101,8,13050,"HEINZ, Henry John, III",R,PA,6
+101,8,13056,"BREAUX, John Berlinger",D,LA,2
+101,8,14002,"ARMSTRONG, William Lester",R,CO,4
+101,8,14009,"COCHRAN, William Thad",R,MS,3
+101,8,14010,"COHEN, William Sebastian",R,ME,6
+101,8,14031,"LOTT, Chester Trent",R,MS,3
+101,8,14056,"SYMMS, Steven Douglas",R,ID,3
+101,8,14073,"METZENBAUM, Howard Morton",D,OH,5
+101,8,14101,"BIDEN, Joseph Robinette (Joe), Jr.",D,DE,5
+101,8,14103,"DOMENICI, Pete Vichi",R,NM,4
+101,8,14105,"HELMS, Jesse",R,NC,3
+101,8,14107,"JOHNSTON, John Bennett, Jr.",D,LA,2
+101,8,14108,"NUNN, Samuel Augustus",D,GA,2
+101,8,14203,"BAUCUS, Max Sieben",D,MT,1
+101,8,14213,"DODD, Christopher John",D,CT,5
+101,8,14226,"GRASSLEY, Charles Ernest",R,IA,7
+101,8,14230,"HARKIN, Thomas Richard (Tom)",D,IA,1
+101,8,14240,"JEFFORDS, James Merrill",R,VT,6
+101,8,14242,"KASTEN, Robert Walter, Jr.",R,WI,4
+101,8,14268,"PRESSLER, Larry Lee",R,SD,7
+101,8,14275,"SIMON, Paul Martin",D,IL,1
+101,8,14282,"WIRTH, Timothy E.",D,CO,5
+101,8,14300,"BUMPERS, Dale",D,AR,1
+101,8,14302,"FORD, Wendell Hampton",D,KY,2
+101,8,14303,"GARN, Edwin Jacob (Jake)",R,UT,3
+101,8,14304,"GLENN, John Herschel, Jr.",D,OH,0
+101,8,14307,"LEAHY, Patrick Joseph",D,VT,5
+101,8,14423,"GORE, Albert Arnold, Jr.",D,TN,0
+101,8,14440,"MIKULSKI, Barbara Ann",D,MD,5
+101,8,14467,"FOWLER, Wyche, Jr.",D,GA,1
+101,8,14500,"CHAFEE, John Hubbard",R,RI,6
+101,8,14501,"DANFORTH, John Claggett",R,MO,4
+101,8,14502,"DeCONCINI, Dennis Webster",D,AZ,1
+101,8,14503,"HATCH, Orrin Grant",R,UT,4
+101,8,14506,"LUGAR, Richard Green",R,IN,7
+101,8,14508,"MOYNIHAN, Daniel Patrick",D,NY,5
+101,8,14509,"SASSER, James Ralph",D,TN,5
+101,8,14511,"WALLOP, Malcolm",R,WY,3
+101,8,14617,"DASCHLE, Thomas Andrew",D,SD,1
+101,8,14628,"GRAMM, William Philip (Phil)",R,TX,3
+101,8,14659,"SHELBY, Richard C.",D,AL,2
+101,8,14700,"BOREN, David Lyle",D,OK,2
+101,8,14701,"BOSCHWITZ, Rudolph Eli (Rudy)",R,MN,7
+101,8,14702,"BRADLEY, William Warren (Bill)",D,NJ,5
+101,8,14703,"DURENBERGER, David Ferdinand",R,MN,6
+101,8,14704,"EXON, J. James",D,NE,2
+101,8,14705,"HEFLIN, Howell Thomas",D,AL,2
+101,8,14706,"HUMPHREY, Gordon John",R,NH,4
+101,8,14708,"KASSEBAUM, Nancy Landon",R,KS,7
+101,8,14709,"LEVIN, Carl",D,MI,1
+101,8,14710,"SIMPSON, Alan Kooi",R,WY,7
+101,8,14712,"WARNER, John William",R,VA,4
+101,8,14713,"MITCHELL, George John",D,ME,5
+101,8,14806,"COATS, Daniel Ray",R,IN,7
+101,8,14900,"D'AMATO, Alfonse Marcello",R,NY,6
+101,8,14902,"DIXON, Alan John",D,IL,2
+101,8,14904,"GORTON, Thomas Slade, III (Slade)",R,WA,7
+101,8,14907,"MURKOWSKI, Frank Hughes",R,AK,3
+101,8,14908,"NICKLES, Donald Lee",R,OK,3
+101,8,14909,"RUDMAN, Warren Bruce",R,NH,6
+101,8,14910,"SPECTER, Arlen",R,PA,6
+101,8,14912,"BINGAMAN, Jesse Francis (Jeff), Jr.",D,NM,0
+101,8,14914,"LAUTENBERG, Frank Raleigh",D,NJ,5
+101,8,14915,"WILSON, Pete",R,CA,4
+101,8,14920,"KERRY, John Forbes",D,MA,5
+101,8,14921,"MCCONNELL, Addison Mitchell (Mitch)",R,KY,3
+101,8,14922,"ROCKEFELLER, John Davison (Jay), IV",D,WV,1
+101,8,15037,"MACK, Connie, III",R,FL,4
+101,8,15039,"McCAIN, John Sidney, III",R,AZ,7
+101,8,15054,"REID, Harry",D,NV,0
+101,8,15501,"BOND, Christopher Samuel (Kit)",R,MO,7
+101,8,15502,"CONRAD, Kent",D,ND,1
+101,8,15503,"GRAHAM, Daniel Robert (Bob)",D,FL,0
+101,8,15504,"SANFORD, (James) Terry",D,NC,0
+101,8,15700,"BRYAN, Richard H",D,NV,0
+101,8,15701,"BURNS, Conrad",R,MT,7
+101,8,15702,"KERREY, J. Robert",D,NE,1
+101,8,15703,"KOHL, Herbert H.",D,WI,1
+101,8,15704,"LIEBERMAN, Joseph I.",D,CT,5
+101,8,15705,"ROBB, Charles Spittal",D,VA,0
+101,9,660,"BENTSEN, Lloyd Millard, Jr.",D,TX,0
+101,9,1252,"BURDICK, Quentin Northrup",D,ND,1
+101,9,1366,"BYRD, Robert Carlyle",D,WV,2
+101,9,4812,"INOUYE, Daniel Ken",D,HI,0
+101,9,9369,"THURMOND, James Strom",R,SC,3
+101,9,10513,"DOLE, Robert Joseph (Bob)",R,KS,4
+101,9,10700,"ADAMS, Brockman (Brock)",D,WA,5
+101,9,10791,"PRYOR, David Hampton",D,AR,1
+101,9,10808,"KENNEDY, Edward Moore (Ted)",D,MA,5
+101,9,10818,"PELL, Claiborne de Borda",D,RI,5
+101,9,11029,"McCLURE, James Albertus",R,ID,3
+101,9,11043,"RIEGLE, Donald Wayne, Jr.",D,MI,5
+101,9,11044,"ROTH, William Victor, Jr.",R,DE,4
+101,9,11203,"HATFIELD, Mark Odom",R,OR,6
+101,9,11204,"HOLLINGS, Ernest Frederick (Fritz)",D,SC,2
+101,9,12103,"CRANSTON, Alan",D,CA,5
+101,9,12107,"PACKWOOD, Robert William",R,OR,6
+101,9,12109,"STEVENS, Theodore Fulton (Ted)",R,AK,4
+101,9,13039,"SARBANES, Paul Spyros",D,MD,5
+101,9,13050,"HEINZ, Henry John, III",R,PA,6
+101,9,13056,"BREAUX, John Berlinger",D,LA,2
+101,9,14002,"ARMSTRONG, William Lester",R,CO,3
+101,9,14009,"COCHRAN, William Thad",R,MS,3
+101,9,14010,"COHEN, William Sebastian",R,ME,6
+101,9,14031,"LOTT, Chester Trent",R,MS,3
+101,9,14056,"SYMMS, Steven Douglas",R,ID,3
+101,9,14073,"METZENBAUM, Howard Morton",D,OH,7
+101,9,14101,"BIDEN, Joseph Robinette (Joe), Jr.",D,DE,7
+101,9,14103,"DOMENICI, Pete Vichi",R,NM,3
+101,9,14105,"HELMS, Jesse",R,NC,3
+101,9,14107,"JOHNSTON, John Bennett, Jr.",D,LA,2
+101,9,14108,"NUNN, Samuel Augustus",D,GA,2
+101,9,14203,"BAUCUS, Max Sieben",D,MT,1
+101,9,14213,"DODD, Christopher John",D,CT,5
+101,9,14226,"GRASSLEY, Charles Ernest",R,IA,6
+101,9,14230,"HARKIN, Thomas Richard (Tom)",D,IA,7
+101,9,14240,"JEFFORDS, James Merrill",R,VT,8
+101,9,14242,"KASTEN, Robert Walter, Jr.",R,WI,4
+101,9,14268,"PRESSLER, Larry Lee",R,SD,4
+101,9,14275,"SIMON, Paul Martin",D,IL,7
+101,9,14282,"WIRTH, Timothy E.",D,CO,5
+101,9,14300,"BUMPERS, Dale",D,AR,1
+101,9,14302,"FORD, Wendell Hampton",D,KY,2
+101,9,14303,"GARN, Edwin Jacob (Jake)",R,UT,3
+101,9,14304,"GLENN, John Herschel, Jr.",D,OH,0
+101,9,14307,"LEAHY, Patrick Joseph",D,VT,5
+101,9,14423,"GORE, Albert Arnold, Jr.",D,TN,0
+101,9,14440,"MIKULSKI, Barbara Ann",D,MD,5
+101,9,14467,"FOWLER, Wyche, Jr.",D,GA,1
+101,9,14500,"CHAFEE, John Hubbard",R,RI,6
+101,9,14501,"DANFORTH, John Claggett",R,MO,6
+101,9,14502,"DeCONCINI, Dennis Webster",D,AZ,1
+101,9,14503,"HATCH, Orrin Grant",R,UT,2
+101,9,14506,"LUGAR, Richard Green",R,IN,8
+101,9,14508,"MOYNIHAN, Daniel Patrick",D,NY,5
+101,9,14509,"SASSER, James Ralph",D,TN,5
+101,9,14511,"WALLOP, Malcolm",R,WY,3
+101,9,14617,"DASCHLE, Thomas Andrew",D,SD,1
+101,9,14628,"GRAMM, William Philip (Phil)",R,TX,4
+101,9,14659,"SHELBY, Richard C.",D,AL,2
+101,9,14700,"BOREN, David Lyle",D,OK,2
+101,9,14701,"BOSCHWITZ, Rudolph Eli (Rudy)",R,MN,8
+101,9,14702,"BRADLEY, William Warren (Bill)",D,NJ,7
+101,9,14703,"DURENBERGER, David Ferdinand",R,MN,4
+101,9,14704,"EXON, J. James",D,NE,1
+101,9,14705,"HEFLIN, Howell Thomas",D,AL,2
+101,9,14706,"HUMPHREY, Gordon John",R,NH,8
+101,9,14708,"KASSEBAUM, Nancy Landon",R,KS,8
+101,9,14709,"LEVIN, Carl",D,MI,7
+101,9,14710,"SIMPSON, Alan Kooi",R,WY,8
+101,9,14712,"WARNER, John William",R,VA,3
+101,9,14713,"MITCHELL, George John",D,ME,5
+101,9,14806,"COATS, Daniel Ray",R,IN,8
+101,9,14900,"D'AMATO, Alfonse Marcello",R,NY,7
+101,9,14902,"DIXON, Alan John",D,IL,2
+101,9,14904,"GORTON, Thomas Slade, III (Slade)",R,WA,8
+101,9,14907,"MURKOWSKI, Frank Hughes",R,AK,3
+101,9,14908,"NICKLES, Donald Lee",R,OK,3
+101,9,14909,"RUDMAN, Warren Bruce",R,NH,6
+101,9,14910,"SPECTER, Arlen",R,PA,7
+101,9,14912,"BINGAMAN, Jesse Francis (Jeff), Jr.",D,NM,0
+101,9,14914,"LAUTENBERG, Frank Raleigh",D,NJ,7
+101,9,14915,"WILSON, Pete",R,CA,6
+101,9,14920,"KERRY, John Forbes",D,MA,7
+101,9,14921,"MCCONNELL, Addison Mitchell (Mitch)",R,KY,3
+101,9,14922,"ROCKEFELLER, John Davison (Jay), IV",D,WV,1
+101,9,15037,"MACK, Connie, III",R,FL,4
+101,9,15039,"McCAIN, John Sidney, III",R,AZ,8
+101,9,15054,"REID, Harry",D,NV,1
+101,9,15501,"BOND, Christopher Samuel (Kit)",R,MO,4
+101,9,15502,"CONRAD, Kent",D,ND,1
+101,9,15503,"GRAHAM, Daniel Robert (Bob)",D,FL,0
+101,9,15504,"SANFORD, (James) Terry",D,NC,0
+101,9,15700,"BRYAN, Richard H",D,NV,2
+101,9,15701,"BURNS, Conrad",R,MT,4
+101,9,15702,"KERREY, J. Robert",D,NE,1
+101,9,15703,"KOHL, Herbert H.",D,WI,7
+101,9,15704,"LIEBERMAN, Joseph I.",D,CT,5
+101,9,15705,"ROBB, Charles Spittal",D,VA,2
+101,10,660,"BENTSEN, Lloyd Millard, Jr.",D,TX,0
+101,10,1252,"BURDICK, Quentin Northrup",D,ND,1
+101,10,1366,"BYRD, Robert Carlyle",D,WV,2
+101,10,4812,"INOUYE, Daniel Ken",D,HI,0
+101,10,9369,"THURMOND, James Strom",R,SC,3
+101,10,10513,"DOLE, Robert Joseph (Bob)",R,KS,4
+101,10,10700,"ADAMS, Brockman (Brock)",D,WA,5
+101,10,10791,"PRYOR, David Hampton",D,AR,6
+101,10,10808,"KENNEDY, Edward Moore (Ted)",D,MA,5
+101,10,10818,"PELL, Claiborne de Borda",D,RI,7
+101,10,11029,"McCLURE, James Albertus",R,ID,3
+101,10,11043,"RIEGLE, Donald Wayne, Jr.",D,MI,1
+101,10,11044,"ROTH, William Victor, Jr.",R,DE,4
+101,10,11203,"HATFIELD, Mark Odom",R,OR,8
+101,10,11204,"HOLLINGS, Ernest Frederick (Fritz)",D,SC,2
+101,10,12103,"CRANSTON, Alan",D,CA,5
+101,10,12107,"PACKWOOD, Robert William",R,OR,8
+101,10,12109,"STEVENS, Theodore Fulton (Ted)",R,AK,4
+101,10,13039,"SARBANES, Paul Spyros",D,MD,5
+101,10,13050,"HEINZ, Henry John, III",R,PA,7
+101,10,13056,"BREAUX, John Berlinger",D,LA,2
+101,10,14002,"ARMSTRONG, William Lester",R,CO,4
+101,10,14009,"COCHRAN, William Thad",R,MS,3
+101,10,14010,"COHEN, William Sebastian",R,ME,8
+101,10,14031,"LOTT, Chester Trent",R,MS,3
+101,10,14056,"SYMMS, Steven Douglas",R,ID,3
+101,10,14073,"METZENBAUM, Howard Morton",D,OH,1
+101,10,14101,"BIDEN, Joseph Robinette (Joe), Jr.",D,DE,1
+101,10,14103,"DOMENICI, Pete Vichi",R,NM,4
+101,10,14105,"HELMS, Jesse",R,NC,3
+101,10,14107,"JOHNSTON, John Bennett, Jr.",D,LA,2
+101,10,14108,"NUNN, Samuel Augustus",D,GA,2
+101,10,14203,"BAUCUS, Max Sieben",D,MT,6
+101,10,14213,"DODD, Christopher John",D,CT,5
+101,10,14226,"GRASSLEY, Charles Ernest",R,IA,9
+101,10,14230,"HARKIN, Thomas Richard (Tom)",D,IA,1
+101,10,14240,"JEFFORDS, James Merrill",R,VT,8
+101,10,14242,"KASTEN, Robert Walter, Jr.",R,WI,4
+101,10,14268,"PRESSLER, Larry Lee",R,SD,9
+101,10,14275,"SIMON, Paul Martin",D,IL,1
+101,10,14282,"WIRTH, Timothy E.",D,CO,5
+101,10,14300,"BUMPERS, Dale",D,AR,6
+101,10,14302,"FORD, Wendell Hampton",D,KY,2
+101,10,14303,"GARN, Edwin Jacob (Jake)",R,UT,3
+101,10,14304,"GLENN, John Herschel, Jr.",D,OH,0
+101,10,14307,"LEAHY, Patrick Joseph",D,VT,5
+101,10,14423,"GORE, Albert Arnold, Jr.",D,TN,0
+101,10,14440,"MIKULSKI, Barbara Ann",D,MD,5
+101,10,14467,"FOWLER, Wyche, Jr.",D,GA,6
+101,10,14500,"CHAFEE, John Hubbard",R,RI,8
+101,10,14501,"DANFORTH, John Claggett",R,MO,4
+101,10,14502,"DeCONCINI, Dennis Webster",D,AZ,6
+101,10,14503,"HATCH, Orrin Grant",R,UT,4
+101,10,14506,"LUGAR, Richard Green",R,IN,9
+101,10,14508,"MOYNIHAN, Daniel Patrick",D,NY,5
+101,10,14509,"SASSER, James Ralph",D,TN,5
+101,10,14511,"WALLOP, Malcolm",R,WY,3
+101,10,14617,"DASCHLE, Thomas Andrew",D,SD,6
+101,10,14628,"GRAMM, William Philip (Phil)",R,TX,3
+101,10,14659,"SHELBY, Richard C.",D,AL,2
+101,10,14700,"BOREN, David Lyle",D,OK,2
+101,10,14701,"BOSCHWITZ, Rudolph Eli (Rudy)",R,MN,9
+101,10,14702,"BRADLEY, William Warren (Bill)",D,NJ,7
+101,10,14703,"DURENBERGER, David Ferdinand",R,MN,8
+101,10,14704,"EXON, J. James",D,NE,6
+101,10,14705,"HEFLIN, Howell Thomas",D,AL,2
+101,10,14706,"HUMPHREY, Gordon John",R,NH,9
+101,10,14708,"KASSEBAUM, Nancy Landon",R,KS,9
+101,10,14709,"LEVIN, Carl",D,MI,1
+101,10,14710,"SIMPSON, Alan Kooi",R,WY,9
+101,10,14712,"WARNER, John William",R,VA,3
+101,10,14713,"MITCHELL, George John",D,ME,5
+101,10,14806,"COATS, Daniel Ray",R,IN,9
+101,10,14900,"D'AMATO, Alfonse Marcello",R,NY,7
+101,10,14902,"DIXON, Alan John",D,IL,2
+101,10,14904,"GORTON, Thomas Slade, III (Slade)",R,WA,9
+101,10,14907,"MURKOWSKI, Frank Hughes",R,AK,3
+101,10,14908,"NICKLES, Donald Lee",R,OK,3
+101,10,14909,"RUDMAN, Warren Bruce",R,NH,8
+101,10,14910,"SPECTER, Arlen",R,PA,8
+101,10,14912,"BINGAMAN, Jesse Francis (Jeff), Jr.",D,NM,0
+101,10,14914,"LAUTENBERG, Frank Raleigh",D,NJ,1
+101,10,14915,"WILSON, Pete",R,CA,4
+101,10,14920,"KERRY, John Forbes",D,MA,1
+101,10,14921,"MCCONNELL, Addison Mitchell (Mitch)",R,KY,3
+101,10,14922,"ROCKEFELLER, John Davison (Jay), IV",D,WV,6
+101,10,15037,"MACK, Connie, III",R,FL,4
+101,10,15039,"McCAIN, John Sidney, III",R,AZ,9
+101,10,15054,"REID, Harry",D,NV,6
+101,10,15501,"BOND, Christopher Samuel (Kit)",R,MO,9
+101,10,15502,"CONRAD, Kent",D,ND,6
+101,10,15503,"GRAHAM, Daniel Robert (Bob)",D,FL,0
+101,10,15504,"SANFORD, (James) Terry",D,NC,0
+101,10,15700,"BRYAN, Richard H",D,NV,2
+101,10,15701,"BURNS, Conrad",R,MT,9
+101,10,15702,"KERREY, J. Robert",D,NE,6
+101,10,15703,"KOHL, Herbert H.",D,WI,1
+101,10,15704,"LIEBERMAN, Joseph I.",D,CT,5
+101,10,15705,"ROBB, Charles Spittal",D,VA,2

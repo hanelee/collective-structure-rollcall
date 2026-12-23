@@ -1,0 +1,16 @@
+bill_number,n_roll_calls,topic,policy_area,roll_calls
+HR1314,6,trade,Economics and Public Finance,"180, 183, 186, 191, 192, 193"
+HR1735,5,defense authorization,Armed Forces and National Security,"215, 229, 275, 276, 277"
+HR22,5,other,Transportation and Public Works,"252, 257, 258, 259, 260"
+S764,4,other,Agriculture and Food,"456, 460, 461, 462"
+HR2146,2,trade,Foreign Trade and International Finance,"218, 219"
+HR644,2,trade,Armed Forces and National Security,"360, 361"
+S2943,2,defense authorization,Armed Forces and National Security,"435, 436"
+S612,2,other,Government Operations and Politics,"501, 502"
+S754,2,other,Government Operations and Politics,"282, 291"
+HR2028,1,other,Economics and Public Finance,500
+HR26,1,other,Finance and Financial Sector,1
+S1177,1,other,Education,245
+SCONRES11,1,other,Economics and Public Finance,83
+SJRES28,1,other,Agriculture and Food,425
+SJRES39,1,other,International Affairs,484

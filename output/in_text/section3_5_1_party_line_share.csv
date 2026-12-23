@@ -1,0 +1,25 @@
+senate,statistic,value
+101,roll calls,638.0
+101,party-line roll calls,46.0
+101,share of roll calls that are party-line,0.07210031347962383
+101,"party-line MAE of positionally moderate senators, latent only",0.4165902404123007
+101,party-line roll calls (each party at least 5 votes),46.0
+101,"mean latent-only MAE, party-line roll calls, all senators",0.26618348387074114
+101,consensus roll calls (each party at least 5 votes),214.0
+101,"mean latent-only MAE, consensus roll calls, all senators",0.17507890426532666
+101,intra-party split roll calls (each party at least 5 votes),305.0
+101,"mean latent-only MAE, intra-party split roll calls, all senators",0.3569580257555914
+101,mixed roll calls (each party at least 5 votes),73.0
+101,"mean latent-only MAE, mixed roll calls, all senators",0.2818952133229737
+114,roll calls,502.0
+114,party-line roll calls,196.0
+114,share of roll calls that are party-line,0.3904382470119522
+114,"party-line MAE of positionally moderate senators, latent only",0.3082166174446019
+114,party-line roll calls (each party at least 5 votes),196.0
+114,"mean latent-only MAE, party-line roll calls, all senators",0.18461129041084143
+114,consensus roll calls (each party at least 5 votes),144.0
+114,"mean latent-only MAE, consensus roll calls, all senators",0.19654573785149873
+114,intra-party split roll calls (each party at least 5 votes),116.0
+114,"mean latent-only MAE, intra-party split roll calls, all senators",0.2949921565292257
+114,mixed roll calls (each party at least 5 votes),46.0
+114,"mean latent-only MAE, mixed roll calls, all senators",0.24403482610225946

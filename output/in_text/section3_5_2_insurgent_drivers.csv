@@ -1,0 +1,11 @@
+rank,rollnumber,bill_number,vote_question,policy_area,procedural,opposes_establishment,procedural_and_opposing,insurgent_votes_nay,insurgent_yea_share,establishment_yea_share,dem_yea_share,rep_yea_share,excess_covoting
+1,85,SCONRES11,On the Amendment,Economics and Public Finance,False,False,False,True,0.0,0.0,0.022727272727272728,0.0,0.43330326527119417
+2,97,SCONRES11,On the Motion,Economics and Public Finance,True,False,False,True,0.125,0.05,0.0,0.07407407407407407,0.2977283088358247
+3,339,HR2029,On the Motion,Economics and Public Finance,True,True,True,True,0.06666666666666667,0.8,0.8604651162790697,0.5094339622641509,0.21966813006803565
+4,336,HR2029,On the Cloture Motion,Economics and Public Finance,True,True,True,True,0.06666666666666667,0.9,0.9534883720930233,0.5660377358490566,0.21098416129381545
+5,164,PN4,On the Cloture Motion,(none: nomination),True,True,True,True,0.0,0.8,1.0,0.37037037037037035,0.19995541745860743
+6,294,HR1314,On the Motion,Economics and Public Finance,True,True,True,True,0.0,0.65,1.0,0.33962264150943394,0.192992073448449
+7,293,HR1314,On the Motion,Economics and Public Finance,True,True,True,True,0.0,0.65,1.0,0.33962264150943394,0.192992073448449
+8,292,HR1314,On the Cloture Motion,Economics and Public Finance,True,True,True,True,0.0,0.65,1.0,0.33962264150943394,0.192992073448449
+9,220,HR1295,On the Cloture Motion,Foreign Trade and International Finance,True,True,True,True,0.07142857142857142,0.95,1.0,0.5769230769230769,0.1904279159007567
+10,394,HR2028,On the Amendment,Economics and Public Finance,False,True,False,True,0.06666666666666667,0.8,1.0,0.5094339622641509,0.18414772880241237

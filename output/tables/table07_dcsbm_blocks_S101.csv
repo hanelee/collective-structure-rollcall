@@ -1,0 +1,7 @@
+block,label,n,composition,mean_positional_extremity,mean_misclassification_rate
+B1,Southern Democrats,16,16D / 0R,0.204,0.521
+B2,Moderate Republicans,10,1D / 9R,0.240,0.426
+B3,Moderate Democrats,18,18D / 0R,0.422,0.052
+B4,Center-right Republicans,19,0D / 19R,0.467,0.053
+B5,Liberal Democrats,19,19D / 0R,0.745,0.043
+B6,Conservative Republicans,17,0D / 17R,0.777,0.018

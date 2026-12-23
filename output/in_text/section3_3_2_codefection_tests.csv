@@ -1,0 +1,18 @@
+statistic,value
+party x roll-call units with at least 2 defectors and 1 loyalist,569.0
+share of units with defector-defector / defector-loyalist edge ratio above 1,0.945518453427065
+mean edge-strength ratio,3.3621150271064777
+median edge-strength ratio,2.545850902483949
+"permutation p, mean edge-strength ratio (5000 permutations)",0.0001999600079984003
+Democrats: connected pairs,208.0
+Democrats: unconnected pairs,1223.0
+"Democrats: mean residual correlation, connected pairs",0.2114522596153846
+"Democrats: mean residual correlation, unconnected pairs",-0.004917906786590352
+Democrats: mean difference in residual correlation,0.21637016640197496
+Democrats: permutation p (5000 permutations),0.0001999600079984003
+Republicans: connected pairs,191.0
+Republicans: unconnected pairs,799.0
+"Republicans: mean residual correlation, connected pairs",0.2118801570680628
+"Republicans: mean residual correlation, unconnected pairs",0.005400125156445556
+Republicans: mean difference in residual correlation,0.20648003191161723
+Republicans: permutation p (5000 permutations),0.0001999600079984003

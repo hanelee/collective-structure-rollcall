@@ -1,0 +1,26 @@
+block,roll,bill,description,procedural,yea_percent_dem_rep_block,excess
+B1,235,S1177,Parental notification under Elementary and Secondary Education Act,False,0/63/26,0.188
+B1,395,HR2028,Eliminate funding for regional commissions,False,0/47/20,0.186
+B1,141,HR2,Update Medicare physician payment rates,False,0/20/0,0.176
+B1,337,HR2029,Military construction and Veterans Affairs appropriations,True,2/55/20,0.172
+B1,449,HR2578,Allow Attorney General to delay or deny firearms transfers,True,98/44/15,0.13
+B2,1,HR26,Substitute amendment,False,71/0/46,0.087
+B2,282,S754,Limit liability protections for cybersecurity privacy violations,False,48/20/29,0.081
+B2,215,HR1735,FY2016 defense authorization,False,49/96/87,0.078
+B2,461,S764,Change effective date,True,62/6/43,0.073
+B2,361,HR644,Reauthorize trade facilitation and enforcement,False,61/94/92,0.063
+B3,85,SCONRES11,Cornyn amdt. on President's FY2016 budget,False,2/0/0,0.227
+B3,323,HR3762,Restrict refugee admissions under security screening provisions,False,0/19/11,0.17
+B3,141,HR2,Update Medicare physician payment rates,False,0/20/17,0.137
+B3,412,HR2577,Zika supplemental appropriations,True,100/10/0,0.109
+B3,375,PN1152,Confirm Secretary of Education,False,98/15/7,0.089
+B4,85,SCONRES11,Cornyn amdt. on President's FY2016 budget,False,2/0/0,0.119
+B4,425,SJRES28,Disapprove USDA catfish inspection rule,False,61/51/43,0.079
+B4,323,HR3762,Restrict refugee admissions,False,0/19/0,0.075
+B4,215,HR1735,FY2016 defense authorization,False,49/96/9,0.073
+B4,141,HR2,Update Medicare physician payment rates,False,0/20/0,0.06
+B5,85,SCONRES11,Cornyn amdt. on President's FY2016 budget,False,2/0/0,0.433
+B5,339,HR2029,Military construction and Veterans Affairs appropriations,True,86/51/7,0.22
+B5,164,PN4,Cloture on Attorney General nomination,True,100/37/0,0.2
+B5,294,HR1314,Concur in House amendment to Bipartisan Budget Act of 2015,True,100/34/0,0.193
+B5,220,HR1295,Extend African Growth and Opportunity Act,True,100/58/7,0.19

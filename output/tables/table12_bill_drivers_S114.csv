@@ -1,0 +1,6 @@
+block,block_label,domain_1,domain_2,domain_3,rolls
+B1,Establishment Republicans,Education (S1177),Regional commissions appr. (HR2028),Medicare physician payment (HR2),"235, 395, 141"
+B2,Moderate Democrats,Substitute amendment (HR26),Cybersecurity (S754),Defense authorization (HR1735),"1, 282, 215"
+B3,Center-right Republicans,Budget resolution (SCONRES11),Refugee screening (HR3762),Medicare physician payment (HR2),"85, 323, 141"
+B4,Liberal Democrats,Budget resolution (SCONRES11),USDA catfish rule (SJRES28),Refugee screening (HR3762),"85, 425, 323"
+B5,Insurgent Republicans,Budget resolution (SCONRES11),Military construction appr. (HR2029),Attorney General nomination (PN4),"85, 339, 164"

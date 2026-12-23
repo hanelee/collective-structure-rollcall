@@ -1,0 +1,5 @@
+statistic,value
+"Spearman rho (positional extremity, mean party-line MAE)",-0.8302164502164502
+standard error sqrt((1 - rho^2) / (n - 2)),0.0565995743117208
+p-value,2.3312748026384696e-26
+senators (n),99.0
